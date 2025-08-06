@@ -1,0 +1,5 @@
+Create Package ‘gecfest’ with the following classes and interfaces 
+Create an abstract class named ‘College’ which contains CollegeName, Address, code as data members, and it also contains void display() as abstract method. 
+Create class CodingContestRegistration which extends abstract class College to read Participated students information (no, name, address, mail and mobile number) and college information , finally display the given information. 
+Create class CulturalPrograms which extends abstract class College to read Participated students information (no, name, address, mail and mobile number) and college information, finally display the given information. 
+Create main class named ‘EventParticipantsDetails’ to display both coding contest and cultural programs participations.  

@@ -1,0 +1,26 @@
+# 🧹 Ignore compiled class files
+*.class
+
+# 🚫 Ignore package folder structure from compilation
+*/gecfest/*.class
+
+# 💻 Ignore IDE specific files (Eclipse / VS Code)
+.project
+.classpath
+.settings/
+.vscode/
+
+# 🛠 Build files
+bin/
+build/
+out/
+
+# 📄 Log and temp files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# 💻 OS specific files
+.DS_Store
+Thumbs.db
