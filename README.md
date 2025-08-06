@@ -75,7 +75,7 @@ javac -d . gecfest\*.java EventParticipantsDetails.java
 
 Below is the sample output of the program after running `EventParticipantsDetails.java`:
 
-![Event Output](images/output.png)
+![Event Output](images/image.png)
 📚 Concepts Demonstrated
 Abstract Classes
 
